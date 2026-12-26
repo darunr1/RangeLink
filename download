@@ -1,0 +1,5 @@
+.pio/
+__pycache__/
+*.pyc
+*.kicad_prl
+.vscode/
